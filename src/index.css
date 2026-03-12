@@ -41,4 +41,105 @@ body {
     font-family: var(--font-inter);
     color: var(--color-dark);
     background-color: #FFFFFF;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.dashboard-shell {
+    background:
+        radial-gradient(circle at top left, rgba(74, 222, 128, 0.12), transparent 28%),
+        linear-gradient(180deg, #f8f8fa 0%, #f3f3f5 100%);
+}
+
+.dashboard-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #d1d1d6 transparent;
+}
+
+.dashboard-scroll::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.dashboard-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.dashboard-scroll::-webkit-scrollbar-thumb {
+    background: #d1d1d6;
+    border-radius: 999px;
+}
+
+.dashboard-scroll::-webkit-scrollbar-thumb:hover {
+    background: #9f9fa8;
+}
+
+.dashboard-prose h2 {
+    margin-top: 2.5em;
+    margin-bottom: 1em;
+    color: #1d1d1f;
+    font-size: clamp(1.8rem, 2.4vw, 2.15rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}
+
+.dashboard-prose h3 {
+    margin-top: 2em;
+    margin-bottom: 0.8em;
+    color: #1d1d1f;
+    font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+.dashboard-prose p,
+.dashboard-prose li {
+    color: #1d1d1f;
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.dashboard-prose p {
+    margin-bottom: 1.7em;
+}
+
+.dashboard-prose ul {
+    margin: 1.5em 0;
+    padding-left: 1.2rem;
+    list-style: disc;
+}
+
+.dashboard-prose li + li {
+    margin-top: 0.7em;
+}
+
+.dashboard-spin {
+    animation: dashboard-spin 1s linear infinite;
+}
+
+.dashboard-pulse {
+    animation: dashboard-pulse 2s ease-in-out infinite;
+}
+
+@keyframes dashboard-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes dashboard-pulse {
+    0%,
+    100% {
+        opacity: 0.3;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.75;
+        transform: scale(1.18);
+    }
 }
